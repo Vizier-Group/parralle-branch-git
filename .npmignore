@@ -1,0 +1,15 @@
+# Source (dist is published, not src)
+src/
+
+# Tests
+tests/
+*.test.ts
+vitest.config.ts
+vitest.integration.config.ts
+
+# Dev config
+.gitignore
+tsconfig.json
+
+# Demo
+pbm-demo*/
